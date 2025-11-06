@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Современный Образовательный Портал</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+      html {
+        scroll-behavior: smooth;
+      }
+      body {
+        font-family: 'Inter', sans-serif;
+      }
+      /* Custom styles for high-contrast mode */
+      .high-contrast {
+        background-color: #000 !important;
+        color: #FFFF00 !important;
+      }
+      .high-contrast h1, .high-contrast h2, .high-contrast h3, .high-contrast h4, .high-contrast h5, .high-contrast h6 {
+        color: #FFFF00 !important;
+        border-color: #FFFF00 !important;
+      }
+      .high-contrast p, .high-contrast span, .high-contrast li, .high-contrast div {
+         color: #FFF !important;
+      }
+      .high-contrast strong {
+        color: #FFFF00 !important;
+      }
+      .high-contrast body, .high-contrast div, .high-contrast header, .high-contrast footer, .high-contrast section, .high-contrast main, .high-contrast nav, .high-contrast aside, .high-contrast article {
+        background-color: #000 !important;
+        border-color: #FFFF00 !important;
+      }
+      .high-contrast a {
+        color: #00FFFF !important;
+        text-decoration: underline !important;
+      }
+      .high-contrast button, .high-contrast [role="button"] {
+        background-color: #000 !important;
+        color: #FFFF00 !important;
+        border: 2px solid #FFFF00 !important;
+      }
+      .high-contrast button:hover, .high-contrast [role="button"]:hover {
+        background-color: #FFFF00 !important;
+        color: #000 !important;
+      }
+      .high-contrast svg {
+        fill: #FFFF00 !important;
+      }
+      .high-contrast img {
+        filter: grayscale(100%) contrast(200%);
+      }
+      .high-contrast input, .high-contrast textarea, .high-contrast select {
+        background-color: #111 !important;
+        color: #FFFF00 !important;
+        border: 1px solid #FFFF00 !important;
+      }
+      /* Increase font size in high contrast mode */
+      html.high-contrast-html {
+        font-size: 115%;
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
+    "react/": "https://aistudiocdn.com/react@^19.2.0/"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>
